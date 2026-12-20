@@ -21,7 +21,7 @@
 </p>
 
 ### Languages & CLI:
-![Python](https://shields.io)
+![Python]()
 ![TypeScript](https://shields.io)
 ![QML](https://shields.io)
 
@@ -31,7 +31,8 @@
 
 ### Environment:
 ![Arch Linux](https://shields.io)
-![KDE](https://shields.io)
+![KDE](https://img.shields.io/badge/KDE-1D99F3?style=for-the-badge&logo=typescript&logoColor=white
+)
 
 ---
 
