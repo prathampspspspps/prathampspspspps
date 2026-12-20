@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./coding_cave.gif" alt="Dark Cave Coding Setup" width="70%" />
+  <img src="./coding_cave.gif" alt="Dark Cave Coding Setup" width="100%" />
 </p>
 
 ## 📘 Introduction
@@ -11,7 +11,7 @@
 - Daily driving Arch Linux (`sudo pacman -Syu` )
 
 <p align="center">
-  <img src="./pacman_typing.gif" alt="sudo pacman -Syu" width="100%" />
+  <img src="./pacman_typing.gif" alt="sudo pacman -Syu" width="60%" />
 </p>
 
 ---
