@@ -22,7 +22,6 @@
 
 ### Languages & CLI:
 ![Python](https://img.shields.io/badge/%E2%80%A2%20Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54    )
-![TypeScript](https://img.shields.io/badge/%E2%80%A2%20CSS3-1572B6?style=for-the-badge&logo=typescript&logoColor=white
 )
 ![QML](https://img.shields.io/badge/QML-41CD52?style=for-the-badge&logo=typescript&logoColor=white   )
 
