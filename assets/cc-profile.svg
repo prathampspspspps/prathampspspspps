@@ -1,0 +1,59 @@
+<svg width="760" height="330" viewBox="0 0 760 330" xmlns="http://w3.org">
+  <rect width="760" height="330" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <path d="M0 10 C0 4.5 4.5 0 10 0 L750 0 C755.5 0 760 4.5 760 10 L760 36 L0 36 Z" fill="#161b22"/>
+  <line x1="0" y1="36" x2="760" y2="36" stroke="#30363d" stroke-width="1"/>
+  
+  <circle cx="20" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="76" y="22" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">cc --profile</text>
+  <text x="740" y="22" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" text-anchor="end">arch / kde</text>
+
+  <g fill="#1793d1" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" xml:space="preserve">
+    <text x="95" y="105">        /\        </text>
+    <text x="95" y="123">       /  \       </text>
+    <text x="95" y="141">      /\   \      </text>
+    <text x="95" y="159">     /      \     </text>
+    <text x="95" y="177">    /   ,,   \    </text>
+    <text x="95" y="195">   /   |  |  -\   </text>
+    <text x="95" y="213">  /_-''    ''-_\  </text>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">
+    <text x="275" y="82" fill="#58a6ff" font-weight="700">prthmx@archlinux</text>
+    <text x="275" y="98" fill="#30363d">─────────────────────────</text>
+    
+    <text x="275" y="120" fill="#58a6ff" font-weight="600">user</text>
+    <text x="355" y="120" fill="#e6edf3">: prthmx</text>
+    
+    <text x="275" y="142" fill="#58a6ff" font-weight="600">handle</text>
+    <text x="355" y="142" fill="#e6edf3">: prathampspspspps</text>
+    
+    <text x="275" y="164" fill="#58a6ff" font-weight="600">os</text>
+    <text x="355" y="164" fill="#e6edf3">: Arch Linux</text>
+    
+    <text x="275" y="186" fill="#58a6ff" font-weight="600">de</text>
+    <text x="355" y="186" fill="#e6edf3">: KDE Plasma</text>
+    
+    <text x="275" y="208" fill="#58a6ff" font-weight="600">langs</text>
+    <text x="355" y="208" fill="#e6edf3">: Python, TypeScript, QML</text>
+    
+    <text x="275" y="230" fill="#58a6ff" font-weight="600">web</text>
+    <text x="355" y="230" fill="#e6edf3">: HTML5, CSS3</text>
+    
+    <text x="275" y="252" fill="#58a6ff" font-weight="600">pkg</text>
+    <text x="355" y="252" fill="#e6edf3">: sudo pacman -Syu</text>
+    
+    <text x="275" y="274" fill="#58a6ff" font-weight="600">mood</text>
+    <text x="355" y="274" fill="#e6edf3">: In the dark cave 🦇</text>
+  </g>
+
+  <rect x="275" y="294" width="22" height="12" fill="#161b22"/>
+  <rect x="297" y="294" width="22" height="12" fill="#ff5f56"/>
+  <rect x="319" y="294" width="22" height="12" fill="#27c93f"/>
+  <rect x="341" y="294" width="22" height="12" fill="#ffbd2e"/>
+  <rect x="363" y="294" width="22" height="12" fill="#58a6ff"/>
+  <rect x="385" y="294" width="22" height="12" fill="#bc8cff"/>
+  <rect x="407" y="294" width="22" height="12" fill="#39c5cf"/>
+  <rect x="429" y="294" width="22" height="12" fill="#e6edf3"/>
+</svg>
