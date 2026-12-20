@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./coding_cave.gif" alt="Dark Cave Coding Setup" width="100%" />
+  <img src="./coding_cave.gif" alt="Dark Cave Coding Setup" width="70%" />
 </p>
 
 ## 📘 Introduction
@@ -15,10 +15,6 @@
 </p>
 
 ---
-
-<p align="center">
-  <img src="" />
-</p>
 
 ### Languages & CLI:
 ![Python](https://img.shields.io/badge/%E2%80%A2%20Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54    )
@@ -37,6 +33,3 @@
 
 ---
 
-<p align="center">
-  <img src="" width="100%" />
-</p>
