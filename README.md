@@ -17,7 +17,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/stack-snapshot.svg" alt="prathampspspspps's Stack Snapshot" />
+  <img src="" />
 </p>
 
 ### Languages & CLI:
