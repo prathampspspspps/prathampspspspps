@@ -21,16 +21,17 @@
 </p>
 
 ### Languages & CLI:
-![Python]()
-![TypeScript](https://shields.io)
-![QML](https://shields.io)
+![Python](https://img.shields.io/badge/%E2%80%A2%20Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54    )
+![TypeScript]()
+![QML](https://img.shields.io/badge/QML-41CD52?style=for-the-badge&logo=typescript&logoColor=white   )
 
 ### Frontend & Web:
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=typescript&logoColor=white  )
+![CSS3](https://img.shields.io/badge/%E2%80%A2%20CSS3-1572B6?style=for-the-badge&logo=typescript&logoColor=white
+)
 
 ### Environment:
-![Arch Linux](https://shields.io)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=typescript&logoColor=white  )
 ![KDE](https://img.shields.io/badge/KDE-1D99F3?style=for-the-badge&logo=typescript&logoColor=white
 )
 
